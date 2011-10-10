@@ -7,7 +7,7 @@ Below is a dependency graph of the plugin itself
 [[example-graph.png]]
 
 # Getting started
-Once the plugin is uploaded in the standard mvn repo, getting a graph should be as easy as
+Once the plugin is uploaded in the standard mvn repo (should be soon), getting a graph should be as easy as
 
      mvn com.github.janssk1:maven-dependencygraph-plugin:1.0:graph
 
