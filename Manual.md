@@ -6,9 +6,15 @@ The plugin generates a graphml file that can be viewed using a tool like www.ywo
 Below is a dependency graph of the plugin itself
 [[example-graph.png]]
 
+# Features
+* Shows a graph of all compile time dependencies. Provided & test scoped dependencies are not shown. Note that the main goal of the plugin is to see why certain dependencies end up in your distribution (ear/war/zip). 
+* If a selected version is not the same as the declared one, the link is annotated with the declared version. 
+* The color of a node depends on the jar size. Big nodes are dark red. Allows to quickly see were big libraries are being used. 
+* The size of each node is also included in it's label.
+
 # Getting started
 Once the plugin is uploaded in the standard mvn repo (should be soon), getting a graph should be as easy as
 
      mvn com.github.janssk1:maven-dependencygraph-plugin:1.0:graph
 
-No modifications of your pom are required, but you could do so if you want to have a shorter command line to remember. 
+No modifications to your pom are required. The plugin does require that all dependencies are in your local maven repository. So make sure your project is correctly setup before running the plugin.
