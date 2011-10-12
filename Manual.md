@@ -13,8 +13,10 @@ Below is a dependency graph of the plugin itself
 * The size of each node is also included in it's label.
 
 # Getting started
-Once the plugin is uploaded in the standard mvn repo (should be soon), getting a graph should be as easy as
+Generating a dependency graph should be as easy as
 
      mvn com.github.janssk1:maven-dependencygraph-plugin:1.0:graph
 
 No modifications to your pom are required. The plugin does require that all dependencies of your project are in your local maven repository. So make sure your project is correctly setup before running the plugin.
+
+You will still need a graphml editor to visualize/layout the graph. 
