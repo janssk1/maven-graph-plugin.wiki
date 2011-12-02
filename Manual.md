@@ -7,7 +7,8 @@ Below is a dependency graph of the plugin itself
 [[example-graph.png]]
 
 # Features
-* Shows a graph of all compile time dependencies. Provided & test scoped dependencies are not shown. Note that the main goal of the plugin is to see why certain dependencies end up in your distribution (ear/war/zip). 
+* Shows a graph of all compile time dependencies. Test scoped dependencies are not shown. 
+* Since 1.1, provided scoped dependencies are included in the graph. They can be hidden by setting the showProvidedScope property to false in the plugin configuration. Hiding provided scope can be useful to only see dependencies that end up in your distribution (ear/war/zip). 
 * If a selected version is not the same as the declared one, the link is annotated with the declared version. 
 * The color of a node depends on the jar size. Big nodes are dark red. Allows to quickly see were big libraries are being used. 
 * The size of each node is also included in it's label.
