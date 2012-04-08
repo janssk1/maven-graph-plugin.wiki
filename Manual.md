@@ -1,7 +1,7 @@
 # About
 The maven-dependency-graph plugin generates dependency graphs of a maven project. This can be helpful in identifying unnecessary and unwanted dependencies. 
 
-The plugin generates files in graphml format that can be viewed using a tool like <www.yworks.com/products/yed>
+The plugin generates files in graphml format that can be viewed using a tool like <http://www.yworks.com/products/yed>
 
 Below is a dependency graph of the plugin itself
 [[example-graph.png]]
