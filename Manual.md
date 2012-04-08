@@ -3,7 +3,7 @@ The maven-dependency-graph plugin generates dependency graphs of a maven project
 
 The plugin generates files in graphml format that can be viewed using a tool like <http://www.yworks.com/products/yed>
 
-Below is a dependency graph of the plugin itself
+Below is a transitive compile dependency graph of the plugin itself
 [[example-graph.png]]
 
 # Features
