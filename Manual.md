@@ -1,13 +1,13 @@
 # About
 The maven-dependency-graph plugin generates dependency graphs of a maven project. This can be helpful in identifying unnecessary and unwanted dependencies. 
 
-The plugin generates files in graphml format that can be viewed using a tool like www.yworks.com/products/yed
+The plugin generates files in graphml format that can be viewed using a tool like <www.yworks.com/products/yed>
 
 Below is a dependency graph of the plugin itself
 [[example-graph.png]]
 
 # Features
-* By default, generates graphs of all standard maven dependency trees. More info on the standard maven dependency mechanism can be found at http://maven.apache.org/guides/introduction/introduction-to-dependency-mechanism.html#Dependency_Scope
+* By default, generates graphs of all standard maven dependency trees. More info on the standard maven dependency mechanism can be found at <http://maven.apache.org/guides/introduction/introduction-to-dependency-mechanism.html#Dependency_Scope>
     * package: All dependencies that are included in wars/ears/etc. Excludes all provided scoped dependencies.
     * compile: All dependencies used during maven compilation. 
     * runtime: All compile time dependencies including runtime scoped dependencies
