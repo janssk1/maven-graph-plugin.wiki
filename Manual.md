@@ -36,8 +36,8 @@ The plugin allows overriding the default list of generated graphs through the gr
      mvn com.github.janssk1:maven-dependencygraph-plugin:1.5:graph -Dgraph.reports=PACKAGE,TEST-TRANSITIVE
 
 # Changelog
-* 1.2 
-** BUG: provided dependencies where purged too aggressively
+* 1.2
+* * BUG: provided dependencies where purged too aggressively
 * 1.5
-** BUG: Create target directory when necessary
-** IMP: Improve logging when artifacts are not found
+* * BUG: Create target directory when necessary
+* * IMP: Improve logging when artifacts are not found
